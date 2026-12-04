@@ -6,4 +6,4 @@ let gobalerror=(err,req,res,next)=>{
     next();
 }
 
-module.exports=gobalerrors
+module.exports=globalerrors
